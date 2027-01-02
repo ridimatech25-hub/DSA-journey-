@@ -1,6 +1,6 @@
 import java.util.*;
 
-class Solution {
+class FizzBuzz {
     public ArrayList<String> fizzBuzz(int n) {
        ArrayList<String> result=new ArrayList<>();
       for(int i=1;i<=n;i++){
